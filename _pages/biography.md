@@ -26,11 +26,13 @@ redirect_from:
 *Department of Civil and Natural Resources Engineering, University of Canterbury*  
 ENCN253 - Soil Mechanics  
 ENCN304 - Deterministic Mathematical Methods (2019 only)  
-ENCI413 - Integrated Civil Engineering Design  
+ENCI413 - Integrated Civil Engineering Design  (2021-2025)
+ENCN452 - Advanced Geotechnical Engineering  
 ENCN454 - Introduction to Geotechnical Earthquake Engineering  
 
 #### Honours and Awards
 
+2025: Natural Hazards Commission Toka Tū Ake Biennial Grant [[Link]](https://www.linkedin.com/posts/naturalhazardscommission_results-are-out-for-our-2026-biennial-grants-activity-7394507023159246848-47KC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAECevhABlt4GCEesGXSX62hzyZZ122Ecphc)  
 2024: Faculty of Engineering Emerging Teaching Award [[Link]](https://www.linkedin.com/posts/uc-engineering_engineeringexcellence-awards2024-congratulations-activity-7257545579247919104-B4JE/?utm_source=share&utm_medium=member_desktop/)  
 2021: Marsden Fund Fast-Start Grant [[Link]](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/marsden/awarded-grants/marsden-fund-awards-2021/)  
 2017: Rutherford Postdoctoral Fellowship [[Link]](https://www.royalsociety.org.nz/what-we-do/funds-and-opportunities/rutherford-foundation/rutherford-foundation-recipients/robin-lee/)  
