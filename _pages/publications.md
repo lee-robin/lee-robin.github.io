@@ -10,10 +10,18 @@ author_profile: true
 
 ### Journal Publications
 
+#### 2026
+
+1. **Lee RL**, Bradley BA, Hill MP, de la Torre CA, Kaiser AE, Wotherspoon LM. (2026). 3D ground motion simulation-based site amplification considering multiple basin geometries: A Wellington, New Zealand, case study. *Bulletin of the Seismological Society of America*, 116(5), 1864-1883. [[PDF]](https://lee-robin.github.io/files/Journal/Lee_2026_WellingtonBasinSimulations_BSSA.pdf) [[Link]](https://doi.org/10.1785/0120260033)
+2. Bradley BA, Abbasnejadfard M, Tarbali K, **Lee RL**, Bae S, Schill C. (2026). Cybershake NZ: Probabilistic seismic hazard analysis in New Zealand using physics-based ground-motion simulations. *Earthquake Spectra*, 42(4). [[PDF]](https://lee-robin.github.io/files/Journal/Bradley_2026_CyberShake200m_EQS.pdf) [[Link]](https://doi.org/10.1002/esp4.70120)
+3. Tiwari A, Bradley BA, **Lee RL**, Kuncar F. Development and validation of New Zealand-wide sedimentary basin models for broadband ground-motion simulation. *Earthquake Spectra*. (accepted)
+4. Dupuis MR, Faulkner J, Bradley BA, **Lee RL**. Hybrid broadband ground-motion simulation validation of Mw8.7 rupture scenarios on the Hikurangi Subduction Zone. *Earthquake Spectra*. (accepted)
+5. Dupuis MR, Bradley BA, **Lee RL**, Kuncar F. Hybrid broadband ground-motion simulation validation of moderate-magnitude subduction earthquakes in New Zealand. *Earthquake Spectra*. (accepted)
+
 #### 2025
 
 1. Kuncar F, Bradley BA, de la Torre CA, Rodriguez-Marek A, Zhu C, **Lee RL**. (2025). Validating alternative methods to account for shallow site effects in hybrid broadband ground-motion simulation of small-magnitude earthquakes in New Zealand. *Earthquake Spectra*, 41(5), 3914-3948. [[PDF]](https://lee-robin.github.io/files/Journal/Kuncar_2025_ValidationShallowSiteEffectsForSimulations_EQS.pdf) [[Link]](https://doi.org/10.1177/87552930251377784)
-2. Dupuis MR, **Lee RL**, Bradley BA. (2025). Hybrid broadband ground-motion sim        ulation validation of small-magnitude subduction earthquakes in New Zealand. *Earthquake Spectra*, 41(5), 4046-4081. [[PDF]](https://lee-robin.github.io/files/Journal/Dupuis_2025_NZSmallMagnitudeSubductionSimulationValidation_EQS.pdf) [[Link]](https://doi.org/10.1177/87552930251353816)
+2. Dupuis MR, **Lee RL**, Bradley BA. (2025). Hybrid broadband ground-motion simulation validation of small-magnitude subduction earthquakes in New Zealand. *Earthquake Spectra*, 41(5), 4046-4081. [[PDF]](https://lee-robin.github.io/files/Journal/Dupuis_2025_NZSmallMagnitudeSubductionSimulationValidation_EQS.pdf) [[Link]](https://doi.org/10.1177/87552930251353816)
 3. **Lee RL**, Cubrinovski M, Bradley BA. (2025). Site classification methodology for TS 1170.5 design spectra. *Bulletin of the New Zealand Society of Earthquake Engineering*.58(1), 11-39. [[PDF]](https://lee-robin.github.io/files/Journal/Lee_2025_SiteClassTS1170p5_BNZSEE.pdf) [[Link]](https://doi.org/10.5459/bnzsee.1686)
 4. Kuncar F, Bradley BA, de la Torre CA, Rodriguez-Marek A, Zhu C, **Lee RL**. (2025). Methods to account for shallow site effects in hybrid broadband ground-motion simulations. *Earthquake Spectra*, 41(2), 1272-1313. [[PDF]](https://lee-robin.github.io/files/Journal/Kuncar_2025_MethodsShallowSiteEffectsForSimulations_EQS.pdf) [[Link]](https://doi.org/10.1177/87552930241301059)
 
