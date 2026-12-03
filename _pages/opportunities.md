@@ -10,9 +10,17 @@ author_profile: true
 
 ### Current Postgraduate Opportunities
 
-Specific projects that Dr Lee is actively seeking PhD candidates to undertake:
+Specific projects that Dr Lee is actively seeking a Masters candidate to undertake:
 
 1. Evaluating Seismic Hazard Analysis and Code Design Provisions for Vertical Ground Motions.
+
+Masters students must be a NZ citizen or resident.
+
+Also seeking strong candidates to apply for PhD scholarships on:
+
+1. Improving Sedimentary Basin Modelling for Physics-Based Ground Motion Simulations through Data Integration and Validation
+
+PhD candidates may be international students.
 
 Email <robin.lee@canterbury.ac.nz> to express interest in these projects. Please provide relevant details to demonstrate suitability.
 
